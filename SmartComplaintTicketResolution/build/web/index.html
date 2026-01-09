@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>ABC Company | Home</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: lightcyan;
+        }
+
+        /* ===== Header ===== */
+        header {           
+    background: linear-gradient(90deg, #1f2937, #374151);
+    color: white;
+            padding: 15px 40px;
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        /* ===== Main Content ===== */
+        .main-container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 50px;
+            gap: 40px;
+        }
+
+        .content-left {
+            flex: 1;
+        }
+
+        .content-left h1 {
+            font-size: 32px;
+            margin-bottom: 15px;
+            color: #1f2937;
+        }
+
+        .content-left p {
+            font-size: 16px;
+            color: #4b5563;
+            line-height: 1.6;
+            margin-bottom: 25px;
+        }
+
+        .content-left a {
+            display: inline-block;
+            padding: 12px 25px;
+            background-color: #2563eb;
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: bold;
+        }
+
+        .content-left a:hover {
+            background-color: #1d4ed8;
+        }
+
+        .image-right {
+            flex: 1;
+            text-align: right;
+        }
+
+        .image-right img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 10px;
+        }
+
+        /* ===== Footer ===== */
+        footer {
+            background-color: #111827;
+            color: #d1d5db;
+            padding: 20px 40px;
+            text-align: center;
+            font-size: 14px;
+            margin-top: 50px;
+        }
+
+        footer a {
+            color: #93c5fd;
+            text-decoration: none;
+            margin: 0 10px;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+
+        /* ===== Responsive ===== */
+        @media (max-width: 900px) {
+            .main-container {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .image-right {
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        ABC Company
+    </header>
+
+    <!-- Main Section -->
+    <div class="main-container">
+
+        <!-- Left Content -->
+        <div class="content-left">
+            <h1>Welcome to Smart Complaint & Ticket Resolution System</h1>
+            <p>
+                Manage and resolve IT support tickets efficiently with our
+                smart and user-friendly platform. Track issues, raise tickets,
+                and get faster resolutions.
+            </p>
+            <a href="login.jsp">Login</a>
+        </div>
+
+        <!-- Right Image -->
+        <div class="image-right">
+            <img src="image/homepage.png" alt="System Illustration">
+        </div>
+
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        © 2026 ABC Company. All Rights Reserved |
+        <a href="#">Privacy Policy</a> |
+        <a href="#">Terms of Service</a> |
+        <a href="#">Contact Us</a>
+    </footer>
+
+</body>
+</html>
